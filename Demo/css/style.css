@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 16px;
+    color: #333;
+}
+
+h1 {
+    padding-left: 4px;
+}
+
+ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.teacher {
+    max-width: 200px;
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #65bdcb;
+    border-radius: 4px;
+}
+
+#btn-container {
+    margin-top: 24px;
+    display: flex;
+    gap: 8px;
+}
+
+.btn {
+    background-color: #65bdcb;
+    padding: 8px;
+    border: none;
+    border-radius: 4px;;
+    color: #fff;
+    cursor: pointer;
+}
